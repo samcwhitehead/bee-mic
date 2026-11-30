@@ -17,7 +17,6 @@ platforms = ["win-64", "linux-64"]
 bee_mic = { path = ".", editable = true }
 
 [tool.pixi.tasks]
-# nb = "jupyter notebook"
 test = "pytest tests/"
 demo-standard = "python scripts/demo_simulations.py standard"
 demo-flyover = "python scripts/demo_simulations.py flyover"
@@ -47,4 +46,4 @@ ipykernel = ">=7.4.0,<8"
 
 [tool.pixi.feature.notebooks.tasks]
 nb = "jupyter lab"
-explore = "jupyter lab notebooks/01_explore_bee_mic.ipynb"
+explore = "jupyter lab notebooks/01_explore_bee_mic.ipynb"  # pixi run -e notebooks explore
